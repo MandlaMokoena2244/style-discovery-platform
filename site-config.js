@@ -16,8 +16,8 @@ window.FASHFORGE = {
     email: 'hello@fashforge.co.za',
     phoneDisplay: '+27 67 256 5980',
     phoneWa: '27672565980',
-    instagram: 'https://www.instagram.com/fashforge_official_account/',
-    instagramHandle: '@fashforge_official_account',
+    instagram: 'https://www.instagram.com/fashforgeclothing/',
+    instagramHandle: '@fashforgeclothing',
     addressLine: '1064 Cornelius Street, Weltevredenpark, Roodepoort, Gauteng, 1709',
     delivery: {
         doorToDoor: 99,

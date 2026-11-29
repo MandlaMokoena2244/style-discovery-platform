@@ -166,7 +166,7 @@ test('shop pages keep a coming-soon grid when the catalogue is empty', () => {
     assert.match(full, /data-catalogue-styles[^>]*data-gender="women"/);
     assert.match(men, /data-catalogue-grid[^>]*data-kind="piece"[^>]*data-gender="men"/);
     assert.match(ui, /New outfits coming soon/);
-    assert.match(ui, /instagram.com\/fashforge_official_account/);
+    assert.match(ui, /instagram.com\/fashforgeclothing/);
     assert.equal(isSoldOut(1), false);
 });
 

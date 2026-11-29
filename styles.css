@@ -1921,10 +1921,12 @@ h1, h2, h3, h4 {
     transform: rotate(180deg);
 }
 .filter-group-panel {
-    display: flex;
     flex-direction: column;
     gap: 0.45rem;
     padding: 0.75rem 0.35rem 0.2rem;
+}
+.filter-group-panel:not([hidden]) {
+    display: flex;
 }
 .filter-option {
     display: flex;

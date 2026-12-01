@@ -15,9 +15,12 @@ function applySiteDetails() {
     document.querySelectorAll('[data-site-reg]').forEach(function(el) {
         el.textContent = site.registration;
     });
-    document.querySelectorAll('[data-site-address]').forEach(function(el) {
-        el.textContent = site.addressLine;
-    });
+    var onTermsPage = /(^|\/)terms-and-conditions(\.html)?$/i.test(location.pathname);
+    if (onTermsPage) {
+        document.querySelectorAll('[data-site-address]').forEach(function(el) {
+            el.textContent = site.addressLine;
+        });
+    }
     if (!site.delivery || typeof site.formatZar !== 'function') return;
     document.querySelectorAll('[data-site-free-from]').forEach(function(el) {
         el.textContent = site.formatZar(site.delivery.freeFrom);

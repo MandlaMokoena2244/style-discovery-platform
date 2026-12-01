@@ -93,11 +93,11 @@ test('the public catalogue lists signed brands only, and old product pages are g
     assert.deepEqual(data.outfits, []);
     assert.ok(data.products.length >= 8);
     const brands = new Set(data.products.map((product) => product.brand));
-    assert.deepEqual(brands, new Set(['Indie Nation', 'LilyCo']));
+    assert.deepEqual(brands, new Set(['Indie Nation', 'LilyCo', 'DE TIAMO']));
     data.products.forEach((product) => {
         assert.ok(['women', 'men', 'kids'].includes(product.category), product.name);
         assert.equal(product.placement, 'brand');
-        assert.match(product.sourceUrl, /^https:\/\/(www\.)?(indienation|lilycodesigns)\.co\.za\//);
+        assert.match(product.sourceUrl, /^https:\/\/(www\.)?(indienation|lilycodesigns|detiamo)\.co\.za\//);
         assert.ok(product.price > 0 && product.price < 10000, product.name);
         assert.ok(product.sizes.length > 0, product.name);
     });

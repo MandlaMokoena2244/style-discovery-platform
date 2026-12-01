@@ -1099,6 +1099,594 @@
       "imageAlts": [
         "Girls Linen Shorts"
       ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Mens Shirt Natural",
+      "category": "men",
+      "department": "Men",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1698,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Natural"
+      ],
+      "description": "Made with linen.",
+      "label": "Shirt",
+      "sourceUrl": "https://detiamo.co.za/products/mens-linen-shirt",
+      "id": "de-tiamo-mens-shirt-natural",
+      "images": [
+        "images/products/de-tiamo-mens-shirt-natural.webp",
+        "images/products/de-tiamo-mens-shirt-natural-2.webp",
+        "images/products/de-tiamo-mens-shirt-natural-3.webp",
+        "images/products/de-tiamo-mens-shirt-natural-4.webp",
+        "images/products/de-tiamo-mens-shirt-natural-5.webp"
+      ],
+      "imageAlt": "Mens Shirt Natural by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 25,
+      "code": "DT-01",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-mens-shirt-natural.webp",
+      "imageAlts": [
+        "Mens Shirt Natural by DE TIAMO",
+        "Mens Shirt Natural by DE TIAMO",
+        "Mens Shirt Natural by DE TIAMO",
+        "Mens Shirt Natural by DE TIAMO",
+        "Mens Shirt Natural by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Mens Shirt Navy",
+      "category": "men",
+      "department": "Men",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1698,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Navy"
+      ],
+      "description": "Made with linen.",
+      "label": "Shirt",
+      "sourceUrl": "https://detiamo.co.za/products/mens-linen-shirt",
+      "id": "de-tiamo-mens-shirt-navy",
+      "images": [
+        "images/products/de-tiamo-mens-shirt-navy.webp",
+        "images/products/de-tiamo-mens-shirt-navy-2.webp",
+        "images/products/de-tiamo-mens-shirt-navy-3.webp",
+        "images/products/de-tiamo-mens-shirt-navy-4.webp"
+      ],
+      "imageAlt": "Mens Shirt Navy by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 26,
+      "code": "DT-02",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-mens-shirt-navy.webp",
+      "imageAlts": [
+        "Mens Shirt Navy by DE TIAMO",
+        "Mens Shirt Navy by DE TIAMO",
+        "Mens Shirt Navy by DE TIAMO",
+        "Mens Shirt Navy by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Mens Shirt Indigo Stripe",
+      "category": "men",
+      "department": "Men",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1698,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Indigo Stripe"
+      ],
+      "description": "Made with linen.",
+      "label": "Shirt",
+      "sourceUrl": "https://detiamo.co.za/products/mens-linen-shirt",
+      "id": "de-tiamo-mens-shirt-indigo-stripe",
+      "images": [
+        "images/products/de-tiamo-mens-shirt-indigo-stripe.webp",
+        "images/products/de-tiamo-mens-shirt-indigo-stripe-2.webp",
+        "images/products/de-tiamo-mens-shirt-indigo-stripe-3.webp",
+        "images/products/de-tiamo-mens-shirt-indigo-stripe-4.webp",
+        "images/products/de-tiamo-mens-shirt-indigo-stripe-5.webp"
+      ],
+      "imageAlt": "Mens Shirt Indigo Stripe by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 27,
+      "code": "DT-03",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-mens-shirt-indigo-stripe.webp",
+      "imageAlts": [
+        "Mens Shirt Indigo Stripe by DE TIAMO",
+        "Mens Shirt Indigo Stripe by DE TIAMO",
+        "Mens Shirt Indigo Stripe by DE TIAMO",
+        "Mens Shirt Indigo Stripe by DE TIAMO",
+        "Mens Shirt Indigo Stripe by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Mens Shorts Natural",
+      "category": "men",
+      "department": "Men",
+      "productCategory": "Clothing",
+      "subcategory": "Shorts",
+      "price": 1436,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Natural"
+      ],
+      "description": "Made with linen.",
+      "label": "Shorts",
+      "sourceUrl": "https://detiamo.co.za/products/mens-linen-shorts",
+      "id": "de-tiamo-mens-shorts-natural",
+      "images": [
+        "images/products/de-tiamo-mens-shorts-natural.webp",
+        "images/products/de-tiamo-mens-shorts-natural-2.webp",
+        "images/products/de-tiamo-mens-shorts-natural-3.webp",
+        "images/products/de-tiamo-mens-shorts-natural-4.webp"
+      ],
+      "imageAlt": "Mens Shorts Natural by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 28,
+      "code": "DT-04",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-mens-shorts-natural.webp",
+      "imageAlts": [
+        "Mens Shorts Natural by DE TIAMO",
+        "Mens Shorts Natural by DE TIAMO",
+        "Mens Shorts Natural by DE TIAMO",
+        "Mens Shorts Natural by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Jody Jacket Olive Green",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Jackets",
+      "price": 2658,
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "colours": [
+        "Olive Green"
+      ],
+      "description": "Made with linen.",
+      "label": "Jacket",
+      "sourceUrl": "https://detiamo.co.za/products/jody-linen-jacket",
+      "id": "de-tiamo-jody-jacket-olive-green",
+      "images": [
+        "images/products/de-tiamo-jody-jacket-olive-green.webp",
+        "images/products/de-tiamo-jody-jacket-olive-green-2.webp",
+        "images/products/de-tiamo-jody-jacket-olive-green-3.webp",
+        "images/products/de-tiamo-jody-jacket-olive-green-4.webp"
+      ],
+      "imageAlt": "Jody Jacket Olive Green by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 29,
+      "code": "DT-05",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-jody-jacket-olive-green.webp",
+      "imageAlts": [
+        "Jody Jacket Olive Green by DE TIAMO",
+        "Jody Jacket Olive Green by DE TIAMO",
+        "Jody Jacket Olive Green by DE TIAMO",
+        "Jody Jacket Olive Green by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Jody Jacket Bleached Denim",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Jackets",
+      "price": 2658,
+      "sizes": [
+        "S",
+        "L"
+      ],
+      "colours": [
+        "Bleached Denim"
+      ],
+      "description": "Made with linen.",
+      "label": "Jacket",
+      "sourceUrl": "https://detiamo.co.za/products/jody-linen-jacket",
+      "id": "de-tiamo-jody-jacket-bleached-denim",
+      "images": [
+        "images/products/de-tiamo-jody-jacket-bleached-denim.webp",
+        "images/products/de-tiamo-jody-jacket-bleached-denim-2.webp"
+      ],
+      "imageAlt": "Jody Jacket Bleached Denim by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 30,
+      "code": "DT-06",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-jody-jacket-bleached-denim.webp",
+      "imageAlts": [
+        "Jody Jacket Bleached Denim by DE TIAMO",
+        "Jody Jacket Bleached Denim by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Nala Top Indigo Stripe",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1423,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Indigo Stripe"
+      ],
+      "description": "Made with linen.",
+      "label": "Top",
+      "sourceUrl": "https://detiamo.co.za/products/nala-top",
+      "id": "de-tiamo-nala-top-indigo-stripe",
+      "images": [
+        "images/products/de-tiamo-nala-top-indigo-stripe.webp",
+        "images/products/de-tiamo-nala-top-indigo-stripe-2.webp"
+      ],
+      "imageAlt": "Nala Top Indigo Stripe by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 31,
+      "code": "DT-07",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-nala-top-indigo-stripe.webp",
+      "imageAlts": [
+        "Nala Top Indigo Stripe by DE TIAMO",
+        "Nala Top Indigo Stripe by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Lined Ava Dress Geo Green",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Dresses",
+      "price": 1750,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Geo Green"
+      ],
+      "description": "Made with cotton.",
+      "label": "Dress",
+      "sourceUrl": "https://detiamo.co.za/products/ava-ls-dress",
+      "id": "de-tiamo-lined-ava-dress-geo-green",
+      "images": [
+        "images/products/de-tiamo-lined-ava-dress-geo-green.webp",
+        "images/products/de-tiamo-lined-ava-dress-geo-green-2.webp"
+      ],
+      "imageAlt": "Lined Ava Dress Geo Green by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 32,
+      "code": "DT-08",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-lined-ava-dress-geo-green.webp",
+      "imageAlts": [
+        "Lined Ava Dress Geo Green by DE TIAMO",
+        "Lined Ava Dress Geo Green by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Maxi Skirt Black Tropical",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Skirts",
+      "price": 1820,
+      "sizes": [
+        "XS",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Black Tropical"
+      ],
+      "description": "Made with cotton.",
+      "label": "Skirt",
+      "sourceUrl": "https://detiamo.co.za/products/cotton-maxi-skirt",
+      "id": "de-tiamo-maxi-skirt-black-tropical",
+      "images": [
+        "images/products/de-tiamo-maxi-skirt-black-tropical.webp"
+      ],
+      "imageAlt": "Maxi Skirt Black Tropical by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 33,
+      "code": "DT-09",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-maxi-skirt-black-tropical.webp",
+      "imageAlts": [
+        "Maxi Skirt Black Tropical by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Anna Button Up Dress Indigo Stripe",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Dresses",
+      "price": 2351,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colours": [
+        "Indigo Stripe"
+      ],
+      "description": "Made with linen.",
+      "label": "Dress",
+      "sourceUrl": "https://detiamo.co.za/products/anna-button-up-dress",
+      "id": "de-tiamo-anna-button-up-dress-indigo-stripe",
+      "images": [
+        "images/products/de-tiamo-anna-button-up-dress-indigo-stripe.webp",
+        "images/products/de-tiamo-anna-button-up-dress-indigo-stripe-2.webp",
+        "images/products/de-tiamo-anna-button-up-dress-indigo-stripe-3.webp",
+        "images/products/de-tiamo-anna-button-up-dress-indigo-stripe-4.webp"
+      ],
+      "imageAlt": "Anna Button Up Dress Indigo Stripe by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 34,
+      "code": "DT-10",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-anna-button-up-dress-indigo-stripe.webp",
+      "imageAlts": [
+        "Anna Button Up Dress Indigo Stripe by DE TIAMO",
+        "Anna Button Up Dress Indigo Stripe by DE TIAMO",
+        "Anna Button Up Dress Indigo Stripe by DE TIAMO",
+        "Anna Button Up Dress Indigo Stripe by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Della Button Up Shirt Cerise",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1717,
+      "sizes": [
+        "M"
+      ],
+      "colours": [
+        "Cerise"
+      ],
+      "description": "Made with linen.",
+      "label": "Shirt",
+      "sourceUrl": "https://detiamo.co.za/products/della-shirt",
+      "id": "de-tiamo-della-button-up-shirt-cerise",
+      "images": [
+        "images/products/de-tiamo-della-button-up-shirt-cerise.webp"
+      ],
+      "imageAlt": "Della Button Up Shirt Cerise by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 35,
+      "code": "DT-11",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-della-button-up-shirt-cerise.webp",
+      "imageAlts": [
+        "Della Button Up Shirt Cerise by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Georgie Pants Black",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Pants",
+      "price": 2125,
+      "sizes": [
+        "L"
+      ],
+      "colours": [
+        "Black"
+      ],
+      "description": "Made with linen.",
+      "label": "Pants",
+      "sourceUrl": "https://detiamo.co.za/products/georgie-linen-pants",
+      "id": "de-tiamo-georgie-pants-black",
+      "images": [
+        "images/products/de-tiamo-georgie-pants-black.webp"
+      ],
+      "imageAlt": "Georgie Pants Black by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 36,
+      "code": "DT-12",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-georgie-pants-black.webp",
+      "imageAlts": [
+        "Georgie Pants Black by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Iris Top Olive Green",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Tops",
+      "price": 1620,
+      "sizes": [
+        "XL"
+      ],
+      "colours": [
+        "Olive Green"
+      ],
+      "description": "Made with linen.",
+      "label": "Top",
+      "sourceUrl": "https://detiamo.co.za/products/iris-top",
+      "id": "de-tiamo-iris-top-olive-green",
+      "images": [
+        "images/products/de-tiamo-iris-top-olive-green.webp"
+      ],
+      "imageAlt": "Iris Top Olive Green by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 37,
+      "code": "DT-13",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-iris-top-olive-green.webp",
+      "imageAlts": [
+        "Iris Top Olive Green by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Isabella Square Neck Dress Black",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Dresses",
+      "price": 1848,
+      "sizes": [
+        "S",
+        "L"
+      ],
+      "colours": [
+        "Black"
+      ],
+      "description": "Made with linen.",
+      "label": "Dress",
+      "sourceUrl": "https://detiamo.co.za/products/isabella-square-neck-maxi-dress",
+      "id": "de-tiamo-isabella-square-neck-dress-black",
+      "images": [
+        "images/products/de-tiamo-isabella-square-neck-dress-black.webp"
+      ],
+      "imageAlt": "Isabella Square Neck Dress Black by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 38,
+      "code": "DT-14",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-isabella-square-neck-dress-black.webp",
+      "imageAlts": [
+        "Isabella Square Neck Dress Black by DE TIAMO"
+      ]
+    },
+    {
+      "brand": "DE TIAMO",
+      "name": "Salt Dress Olive Green",
+      "category": "women",
+      "department": "Women",
+      "productCategory": "Clothing",
+      "subcategory": "Dresses",
+      "price": 1457,
+      "sizes": [
+        "S"
+      ],
+      "colours": [
+        "Olive Green"
+      ],
+      "description": "Made with linen.",
+      "label": "Dress",
+      "sourceUrl": "https://detiamo.co.za/products/salt-dress",
+      "id": "de-tiamo-salt-dress-olive-green",
+      "images": [
+        "images/products/de-tiamo-salt-dress-olive-green.webp"
+      ],
+      "imageAlt": "Salt Dress Olive Green by DE TIAMO",
+      "paymentLink": "",
+      "inStock": true,
+      "stockId": 39,
+      "code": "DT-15",
+      "sellAlone": true,
+      "page": "",
+      "placement": "brand",
+      "image": "images/products/de-tiamo-salt-dress-olive-green.webp",
+      "imageAlts": [
+        "Salt Dress Olive Green by DE TIAMO"
+      ]
     }
   ],
   "outfits": []

@@ -120,11 +120,11 @@
                 '</label>';
         }).join('');
         return '<div class="filter-group">' +
-            '<button type="button" class="filter-group-toggle" aria-expanded="false" aria-controls="filter-panel-' + section + '">' +
+            '<button type="button" class="filter-group-toggle" aria-expanded="true" aria-controls="filter-panel-' + section + '">' +
             '<span>' + escapeHtml(SECTION_LABELS[section] || section) + '</span>' +
             chevron() +
             '</button>' +
-            '<div class="filter-group-panel" id="filter-panel-' + section + '" hidden>' + checks + '</div>' +
+            '<div class="filter-group-panel" id="filter-panel-' + section + '">' + checks + '</div>' +
             '</div>';
     }
 

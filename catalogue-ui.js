@@ -66,7 +66,7 @@
         return '<div class="catalogue-empty">' +
             '<h2>' + escapeHtml(title || 'New pieces coming soon') + '</h2>' +
             '<p>' + escapeHtml(text || 'Follow us on Instagram for the first drop.') + '</p>' +
-            '<p><a href="https://www.instagram.com/fashforge_official_account/" target="_blank" rel="noopener noreferrer">@fashforge_official_account</a></p>' +
+            '<p><a href="https://www.instagram.com/fashforgeclothing/" target="_blank" rel="noopener noreferrer">@fashforgeclothing</a></p>' +
             '</div>';
     }
 

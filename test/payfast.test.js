@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 
 const {
     phpUrlEncode,
@@ -113,6 +114,128 @@ test('the public catalogue lists signed brands only, and old product pages are g
     const end = script.indexOf('\n};', start);
     const pieceStock = Function('return ' + script.slice(start + 'const PIECE_STOCK = '.length, end + 2))();
     assert.deepEqual(pieceStock.pieces, {});
+});
+
+const HELD_WALK_SHORTS = [
+    'indie-nation-gardenia-walk-shorts',
+    'indie-nation-hawk-moth-walk-shorts',
+    'indie-nation-skull-dagger-tattoo-walk-shorts'
+];
+
+test('Indie Nation mens walk shorts are held off the live catalogue until restock', async () => {
+    const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'products.json'), 'utf8'));
+    const liveIds = data.products.map((product) => product.id);
+    HELD_WALK_SHORTS.forEach((id) => assert.equal(liveIds.includes(id), false, id));
+    assert.deepEqual((data.unpublished && data.unpublished.products || []).map((product) => product.id), HELD_WALK_SHORTS);
+    data.unpublished.products.forEach((product) => {
+        assert.equal(product.brand, 'Indie Nation');
+        assert.ok(product.price > 0, product.id);
+        assert.ok(product.sizes.length > 0, product.id);
+        product.images.forEach((image) => {
+            assert.equal(fs.existsSync(path.join(ROOT, image)), true, image);
+        });
+    });
+    const byId = Object.fromEntries(data.products.map((product) => [product.id, product]));
+    assert.equal(byId['lilyco-classic-linen-shorts'].name, 'Classic Linen Shorts');
+    assert.equal(byId['lilyco-classic-linen-shorts'].price, 250);
+    assert.equal(byId['lilyco-girls-linen-shorts'].price, 150);
+    assert.equal(byId['de-tiamo-mens-shorts-natural'].name, 'Mens Shorts Natural');
+    assert.equal(byId['de-tiamo-mens-shorts-natural'].price, 1436);
+    assert.equal(byId['indie-nation-hawk-moth-sleepers'].name, 'HAWK MOTH SLEEPERS');
+    assert.equal(byId['indie-nation-hawk-moth-sleepers'].price, 95);
+    assert.equal(Object.keys(STOCK).length, data.products.length);
+    HELD_WALK_SHORTS.forEach((id) => {
+        const held = data.unpublished.products.find((product) => product.id === id);
+        assert.equal(STOCK[held.stockId], undefined);
+        assert.equal(PIECES[held.name], undefined);
+    });
+
+    const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+    const pages = fs.readdirSync(ROOT).filter((name) => name.endsWith('.html') || name.endsWith('.js') || name.endsWith('.xml'));
+    pages.forEach((name) => {
+        const text = fs.readFileSync(path.join(ROOT, name), 'utf8');
+        HELD_WALK_SHORTS.forEach((id) => assert.equal(text.includes(id), false, name + ' ' + id));
+    });
+    HELD_WALK_SHORTS.forEach((id) => assert.equal(sitemap.includes(id), false));
+
+    function grid(dataset) {
+        return { dataset, innerHTML: '' };
+    }
+    const indie = grid({ kind: 'piece', brand: 'Indie Nation', department: '', gender: '', style: '', emptyTitle: 'New pieces coming soon', emptyText: '' });
+    const men = grid({ kind: 'piece', brand: '', department: 'Men,Unisex', gender: 'men', style: '', emptyTitle: '', emptyText: '' });
+    const women = grid({ kind: 'piece', brand: '', department: 'Women,Unisex', gender: 'women', style: '', emptyTitle: '', emptyText: '' });
+    const lilyco = grid({ kind: 'piece', brand: 'LilyCo', department: '', gender: '', style: '', emptyTitle: '', emptyText: '' });
+    const detiamo = grid({ kind: 'piece', brand: 'DE TIAMO', department: '', gender: '', style: '', emptyTitle: '', emptyText: '' });
+    const productMount = { innerHTML: '', querySelector() { return null; } };
+    const location = { search: '?id=indie-nation-gardenia-walk-shorts' };
+    const context = {
+        window: { location, FASHFORGE: { checkoutEnabled: true } },
+        document: {
+            title: '',
+            querySelectorAll(selector) {
+                if (selector === '[data-catalogue-grid]') return [indie, men, women, lilyco, detiamo];
+                return [];
+            },
+            querySelector(selector) {
+                if (selector === '[data-catalogue-product]') return productMount;
+                return null;
+            },
+            dispatchEvent() {}
+        },
+        URLSearchParams,
+        CustomEvent: function CustomEvent() {}
+    };
+    vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'catalogue-ui.js'), 'utf8'), context);
+    context.window.renderFashforgeCatalogue(data);
+    [indie, men, women, lilyco, detiamo].forEach((cardGrid) => {
+        HELD_WALK_SHORTS.forEach((id) => assert.equal(cardGrid.innerHTML.includes(id), false, id));
+        assert.equal(cardGrid.innerHTML.includes('Gardenia Walk Shorts'), false);
+        assert.equal(cardGrid.innerHTML.includes('Hawk Moth Walk Shorts'), false);
+        assert.equal(cardGrid.innerHTML.includes('Skull &amp; Dagger Tattoo Walk Shorts'), false);
+    });
+    assert.match(indie.innerHTML, /indie-nation-punk-s-not-dead-unisex-tee/);
+    assert.match(indie.innerHTML, /indie-nation-hawk-moth-sleepers/);
+    assert.match(men.innerHTML, /de-tiamo-mens-shorts-natural/);
+    assert.match(women.innerHTML, /lilyco-classic-linen-shorts/);
+    assert.match(lilyco.innerHTML, /lilyco-classic-linen-shorts/);
+    assert.match(lilyco.innerHTML, /lilyco-girls-linen-shorts/);
+    assert.match(detiamo.innerHTML, /de-tiamo-mens-shorts-natural/);
+    assert.match(productMount.innerHTML, /could not find that piece/);
+    assert.equal(productMount.innerHTML.includes('btn-add-cart'), false);
+    HELD_WALK_SHORTS.forEach((id) => {
+        location.search = '?id=' + id;
+        context.window.renderFashforgeCatalogue(data);
+        assert.match(productMount.innerHTML, /could not find that piece/);
+        assert.equal(productMount.innerHTML.includes(id), false);
+    });
+    location.search = '?id=de-tiamo-mens-shorts-natural';
+    context.window.renderFashforgeCatalogue(data);
+    assert.match(productMount.innerHTML, /Mens Shorts Natural/);
+    assert.match(productMount.innerHTML, /btn-add-cart/);
+
+    const script = fs.readFileSync(path.join(ROOT, 'script.js'), 'utf8');
+    const helpers = script.slice(script.indexOf('// Product purchase helpers.'), script.indexOf('// End product purchase helpers.'));
+    const purchase = { window: { FASHFORGE: {} }, document: { createElement() { return {}; } } };
+    vm.runInNewContext(helpers, purchase);
+    assert.throws(
+        () => purchase.productCartItems(data, 'indie-nation-gardenia-walk-shorts', { size: 'M' }, 1),
+        /unavailable/
+    );
+    const kept = purchase.productCartItems(data, 'de-tiamo-mens-shorts-natural', { size: 'M' }, 1);
+    assert.equal(kept[0].id, 'de-tiamo-mens-shorts-natural');
+    assert.equal(kept[0].price, 1436);
+
+    for (const name of ['Gardenia Walk Shorts', 'Hawk Moth Walk Shorts', 'Skull & Dagger Tattoo Walk Shorts']) {
+        const response = await handleCheckout({
+            httpMethod: 'POST',
+            body: JSON.stringify({
+                customer: customer(),
+                items: [{ name, price: 1, qty: 1, size: 'M' }]
+            })
+        }, { env: ENV });
+        assert.equal(response.statusCode, 400);
+        assert.match(JSON.parse(response.body).error, /no longer available/);
+    }
 });
 
 test('an item that is not in the catalogue is refused', async () => {

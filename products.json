@@ -2,138 +2,6 @@
   "products": [
     {
       "brand": "Indie Nation",
-      "name": "Gardenia Walk Shorts",
-      "category": "men",
-      "department": "Men",
-      "productCategory": "Clothing",
-      "subcategory": "Shorts",
-      "price": 745,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-      ],
-      "colours": [],
-      "description": "100% premium quality twill cotton Model wears charcoal in size M White digital printed fabric Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
-      "label": "Shorts",
-      "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/gardenia-walk-shorts/",
-      "id": "indie-nation-gardenia-walk-shorts",
-      "images": [
-        "images/products/indie-nation-gardenia-walk-shorts.webp",
-        "images/products/indie-nation-gardenia-walk-shorts-2.webp",
-        "images/products/indie-nation-gardenia-walk-shorts-3.webp",
-        "images/products/indie-nation-gardenia-walk-shorts-4.webp",
-        "images/products/indie-nation-gardenia-walk-shorts-5.webp"
-      ],
-      "imageAlt": "Gardenia Walk Shorts by Indie Nation",
-      "paymentLink": "",
-      "inStock": true,
-      "stockId": 1,
-      "code": "IN-01",
-      "sellAlone": true,
-      "page": "",
-      "placement": "brand",
-      "image": "images/products/indie-nation-gardenia-walk-shorts.webp",
-      "imageAlts": [
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS"
-      ]
-    },
-    {
-      "brand": "Indie Nation",
-      "name": "Hawk Moth Walk Shorts",
-      "category": "men",
-      "department": "Men",
-      "productCategory": "Clothing",
-      "subcategory": "Shorts",
-      "price": 645,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-      ],
-      "colours": [],
-      "description": "100% premium quality twill cotton Model wears charcoal in size M White print on the thighs Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
-      "label": "Shorts",
-      "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/hawk-moth-walk-shorts/",
-      "id": "indie-nation-hawk-moth-walk-shorts",
-      "images": [
-        "images/products/indie-nation-hawk-moth-walk-shorts.webp",
-        "images/products/indie-nation-hawk-moth-walk-shorts-2.webp",
-        "images/products/indie-nation-hawk-moth-walk-shorts-3.webp",
-        "images/products/indie-nation-hawk-moth-walk-shorts-4.webp",
-        "images/products/indie-nation-hawk-moth-walk-shorts-5.webp"
-      ],
-      "imageAlt": "Hawk Moth Walk Shorts by Indie Nation",
-      "paymentLink": "",
-      "inStock": true,
-      "stockId": 2,
-      "code": "IN-02",
-      "sellAlone": true,
-      "page": "",
-      "placement": "brand",
-      "image": "images/products/indie-nation-hawk-moth-walk-shorts.webp",
-      "imageAlts": [
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS"
-      ]
-    },
-    {
-      "brand": "Indie Nation",
-      "name": "Skull & Dagger Tattoo Walk Shorts",
-      "category": "men",
-      "department": "Men",
-      "productCategory": "Clothing",
-      "subcategory": "Shorts",
-      "price": 645,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-      ],
-      "colours": [],
-      "description": "100% premium quality twill cotton Model wears black in size M White print on the thighs Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
-      "label": "Shorts",
-      "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/skull-dagger-tattoo-walk-shorts/",
-      "id": "indie-nation-skull-dagger-tattoo-walk-shorts",
-      "images": [
-        "images/products/indie-nation-skull-dagger-tattoo-walk-shorts.webp",
-        "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-2.webp",
-        "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-3.webp",
-        "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-4.webp",
-        "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-5.webp"
-      ],
-      "imageAlt": "Skull & Dagger Tattoo Walk Shorts by Indie Nation",
-      "paymentLink": "",
-      "inStock": true,
-      "stockId": 3,
-      "code": "IN-03",
-      "sellAlone": true,
-      "page": "",
-      "placement": "brand",
-      "image": "images/products/indie-nation-skull-dagger-tattoo-walk-shorts.webp",
-      "imageAlts": [
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS",
-        "MENS CASUAL SHORTS"
-      ]
-    },
-    {
-      "brand": "Indie Nation",
       "name": "PUNK'S NOT DEAD UNISEX TEE",
       "category": "men",
       "department": "Unisex",
@@ -1689,5 +1557,142 @@
       ]
     }
   ],
-  "outfits": []
+  "outfits": [],
+  "unpublished": {
+    "note": "Held off the live catalogue on 1 December 2026. Indie Nation cannot produce these men's walk shorts (Gardenia fabric is gone). Restock expected January or February 2027. Listing pages, product pages, and checkout read products only, so these entries are not browsable or sellable. To bring one back, move that object into products and delete it here. Do not delete the image files.",
+    "products": [
+      {
+        "brand": "Indie Nation",
+        "name": "Gardenia Walk Shorts",
+        "category": "men",
+        "department": "Men",
+        "productCategory": "Clothing",
+        "subcategory": "Shorts",
+        "price": 745,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "colours": [],
+        "description": "100% premium quality twill cotton Model wears charcoal in size M White digital printed fabric Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
+        "label": "Shorts",
+        "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/gardenia-walk-shorts/",
+        "id": "indie-nation-gardenia-walk-shorts",
+        "images": [
+          "images/products/indie-nation-gardenia-walk-shorts.webp",
+          "images/products/indie-nation-gardenia-walk-shorts-2.webp",
+          "images/products/indie-nation-gardenia-walk-shorts-3.webp",
+          "images/products/indie-nation-gardenia-walk-shorts-4.webp",
+          "images/products/indie-nation-gardenia-walk-shorts-5.webp"
+        ],
+        "imageAlt": "Gardenia Walk Shorts by Indie Nation",
+        "paymentLink": "",
+        "inStock": true,
+        "stockId": 1,
+        "code": "IN-01",
+        "sellAlone": true,
+        "page": "",
+        "placement": "brand",
+        "image": "images/products/indie-nation-gardenia-walk-shorts.webp",
+        "imageAlts": [
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS"
+        ]
+      },
+      {
+        "brand": "Indie Nation",
+        "name": "Hawk Moth Walk Shorts",
+        "category": "men",
+        "department": "Men",
+        "productCategory": "Clothing",
+        "subcategory": "Shorts",
+        "price": 645,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "colours": [],
+        "description": "100% premium quality twill cotton Model wears charcoal in size M White print on the thighs Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
+        "label": "Shorts",
+        "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/hawk-moth-walk-shorts/",
+        "id": "indie-nation-hawk-moth-walk-shorts",
+        "images": [
+          "images/products/indie-nation-hawk-moth-walk-shorts.webp",
+          "images/products/indie-nation-hawk-moth-walk-shorts-2.webp",
+          "images/products/indie-nation-hawk-moth-walk-shorts-3.webp",
+          "images/products/indie-nation-hawk-moth-walk-shorts-4.webp",
+          "images/products/indie-nation-hawk-moth-walk-shorts-5.webp"
+        ],
+        "imageAlt": "Hawk Moth Walk Shorts by Indie Nation",
+        "paymentLink": "",
+        "inStock": true,
+        "stockId": 2,
+        "code": "IN-02",
+        "sellAlone": true,
+        "page": "",
+        "placement": "brand",
+        "image": "images/products/indie-nation-hawk-moth-walk-shorts.webp",
+        "imageAlts": [
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS"
+        ]
+      },
+      {
+        "brand": "Indie Nation",
+        "name": "Skull & Dagger Tattoo Walk Shorts",
+        "category": "men",
+        "department": "Men",
+        "productCategory": "Clothing",
+        "subcategory": "Shorts",
+        "price": 645,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "colours": [],
+        "description": "100% premium quality twill cotton Model wears black in size M White print on the thighs Comfy side & back pockets Elasticated waistband with black drawstring detail Proudly crafted in Cape Town, South Africa",
+        "label": "Shorts",
+        "sourceUrl": "https://www.indienation.co.za/shop/adults/bottoms/skull-dagger-tattoo-walk-shorts/",
+        "id": "indie-nation-skull-dagger-tattoo-walk-shorts",
+        "images": [
+          "images/products/indie-nation-skull-dagger-tattoo-walk-shorts.webp",
+          "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-2.webp",
+          "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-3.webp",
+          "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-4.webp",
+          "images/products/indie-nation-skull-dagger-tattoo-walk-shorts-5.webp"
+        ],
+        "imageAlt": "Skull & Dagger Tattoo Walk Shorts by Indie Nation",
+        "paymentLink": "",
+        "inStock": true,
+        "stockId": 3,
+        "code": "IN-03",
+        "sellAlone": true,
+        "page": "",
+        "placement": "brand",
+        "image": "images/products/indie-nation-skull-dagger-tattoo-walk-shorts.webp",
+        "imageAlts": [
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS",
+          "MENS CASUAL SHORTS"
+        ]
+      }
+    ]
+  }
 }

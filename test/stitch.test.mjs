@@ -493,6 +493,14 @@ test('empty, unknown, missing size, invalid quantity and duplicate quantity bypa
     assert.throws(() => priceCart([item], 'free'));
     const sold = catalogue.products.find(p => p.sizes?.length === 0);
     if (sold) assert.throws(() => priceCart([{ ...item, id: sold.id }], 'door'));
+    for (const id of ['indie-nation-gardenia-walk-shorts', 'indie-nation-hawk-moth-walk-shorts', 'indie-nation-skull-dagger-tattoo-walk-shorts']) {
+        assert.equal(catalogue.products.some(p => p.id === id), false);
+        assert.throws(() => priceCart([{ id, size: 'M', qty: 1 }], 'door'), /unavailable/);
+    }
+    const stillSold = catalogue.products.find(p => p.id === 'de-tiamo-mens-shorts-natural');
+    assert.equal(priceCart([{ id: stillSold.id, size: stillSold.sizes[0], qty: 1 }], 'door').items[0].name, 'Mens Shorts Natural');
+    const lilyShorts = catalogue.products.find(p => p.id === 'lilyco-classic-linen-shorts');
+    assert.equal(priceCart([{ id: lilyShorts.id, size: lilyShorts.sizes[0], qty: 1 }], 'door').items[0].name, 'Classic Linen Shorts');
 });
 test('customer validation and live credentials fail closed', () => {
     assert.equal(validateCustomer(customer).mobile, '+27820000000');

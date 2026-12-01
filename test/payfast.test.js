@@ -150,6 +150,15 @@ test('Indie Nation mens walk shorts are held off the live catalogue until restoc
         assert.equal(PIECES[held.name], undefined);
     });
 
+    const indiePage = fs.readFileSync(path.join(ROOT, 'brand-indie-nation.html'), 'utf8');
+    const brandsPage = fs.readFileSync(path.join(ROOT, 'brands.html'), 'utf8');
+    assert.equal(indiePage.includes('Walk shorts'), false);
+    assert.equal(brandsPage.includes('Walk shorts'), false);
+    assert.match(indiePage, /Tees, caps, earrings and baby shoes\./);
+    assert.match(brandsPage, /Tees, caps, earrings and baby shoes from Indie Nation\./);
+    assert.match(brandsPage, /Dresses, tops and kids' pieces from LilyCo\./);
+    assert.match(brandsPage, /Linen and cotton pieces from DE TIAMO\./);
+
     const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
     const pages = fs.readdirSync(ROOT).filter((name) => name.endsWith('.html') || name.endsWith('.js') || name.endsWith('.xml'));
     pages.forEach((name) => {
